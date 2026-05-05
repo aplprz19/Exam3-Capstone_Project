@@ -9,3 +9,4 @@ A regular queue processes items in FIFO order. However, that does not work well 
 ## UML Diagram: 
 
 ![UML Diagram](capstone_uml.png)
+![](/Users/guapguap/Desktop/Capstone_UML.png)
